@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Support VibeBuilder - Help us build messenger-first AI website creation">
+    <meta name="theme-color" content="#6366f1">
+    <title>Support VibeBuilder | Sponsor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- ============================================
+         MAIN CONTAINER
+         ============================================ -->
+    <main class="container">
+        
+        <!-- ========================================
+             HERO SECTION
+             Main headline and value proposition
+             ======================================== -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <h1 id="hero-title" class="hero-title">Support VibeBuilder</h1>
+                <p class="hero-subtitle">Help us build messenger-first AI website creation.</p>
+            </div>
+        </section>
+
+        <!-- ========================================
+             WHY SUPPORT SECTION
+             Explains the need for financial support
+             ======================================== -->
+        <section class="why-support" aria-labelledby="why-title">
+            <div class="section-card">
+                <h2 id="why-title" class="section-title">Why Your Support Matters</h2>
+                <ul class="support-reasons">
+                    <li class="reason-item">
+                        <span class="reason-icon" aria-hidden="true">🖥️</span>
+                        <div class="reason-content">
+                            <strong>Hosting Costs</strong>
+                            <p>Reliable servers and infrastructure to keep VibeBuilder running 24/7.</p>
+                        </div>
+                    </li>
+                    <li class="reason-item">
+                        <span class="reason-icon" aria-hidden="true">🤖</span>
+                        <div class="reason-content">
+                            <strong>API Costs</strong>
+                            <p>AI model access and third-party integrations that power the magic.</p>
+                        </div>
+                    </li>
+                    <li class="reason-item">
+                        <span class="reason-icon" aria-hidden="true">⏱️</span>
+                        <div class="reason-content">
+                            <strong>Development Time</strong>
+                            <p>Dedicated hours to build, test, and improve features continuously.</p>
+                        </div>
+                    </li>
+                    <li class="reason-item">
+                        <span class="reason-icon" aria-hidden="true">🚀</span>
+                        <div class="reason-content">
+                            <strong>Future Features</strong>
+                            <p>New capabilities, integrations, and improvements on the roadmap.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ========================================
+             SUPPORT OPTIONS SECTION
+             Payment methods and CTAs
+             ======================================== -->
+        <section class="support-options" aria-labelledby="options-title">
+            <h2 id="options-title" class="section-title">Choose How to Support</h2>
+            
+            <div class="options-grid">
+                <!-- Primary Option: Stripe -->
+                <div class="option-card option-primary">
+                    <div class="option-badge">Recommended</div>
+                    <h3 class="option-title">One-Time or Recurring</h3>
+                    <p class="option-description">
+                        Make a secure payment via Stripe. Choose any amount that works for you.
+                    </p>
+                    <a 
+                        href="{{STRIPE_PAYMENT_LINK}}" 
+                        class="btn btn-primary" 
+                        id="stripe-btn"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Support via Stripe payment"
+                    >
+                        <span class="btn-icon" aria-hidden="true">💳</span>
+                        Support via Stripe
+                    </a>
+                    <p class="option-note">Secure payment powered by Stripe</p>
+                </div>
+
+                <!-- Secondary Option: Patreon -->
+                <div class="option-card option-secondary">
+                    <h3 class="option-title">Become a Patron</h3>
+                    <p class="option-description">
+                        Join our community on Patreon for exclusive updates and behind-the-scenes content.
+                    </p>
+                    <a 
+                        href="{{PATREON_LINK}}" 
+                        class="btn btn-secondary" 
+                        id="patreon-btn"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Support via Patreon"
+                    >
+                        <span class="btn-icon" aria-hidden="true">🎨</span>
+                        Support on Patreon
+                    </a>
+                    <p class="option-note">Monthly membership with perks</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+             TRANSPARENCY SECTION
+             How funds are used
+             ======================================== -->
+        <section class="transparency" aria-labelledby="transparency-title">
+            <div class="section-card transparency-card">
+                <h2 id="transparency-title" class="section-title">Where Your Money Goes</h2>
+                <p class="transparency-intro">
+                    We believe in complete transparency. Here's how your contributions are allocated:
+                </p>
+                <div class="allocation-grid">
+                    <div class="allocation-item">
+                        <span class="allocation-percent">40%</span>
+                        <span class="allocation-label">Infrastructure & Hosting</span>
+                    </div>
+                    <div class="allocation-item">
+                        <span class="allocation-percent">30%</span>
+                        <span class="allocation-label">AI & API Services</span>
+                    </div>
+                    <div class="allocation-item">
+                        <span class="allocation-percent">20%</span>
+                        <span class="allocation-label">Development & Features</span>
+                    </div>
+                    <div class="allocation-item">
+                        <span class="allocation-percent">10%</span>
+                        <span class="allocation-label">Community & Support</span>
+                    </div>
+                </div>
+                <p class="transparency-note">
+                    Every contribution, no matter the size, helps us continue building and improving VibeBuilder. 
+                    Thank you for being part of our journey.
+                </p>
+            </div>
+        </section>
+
+        <!-- ========================================
+             FOOTER
+             ======================================== -->
+        <footer class="footer">
+            <p>&copy; 2026 VibeBuilder. Built with passion.</p>
+        </footer>
+    </main>
+
+    <!-- ============================================
+         THANK YOU MODAL
+         Displayed after clicking support buttons
+         ============================================ -->
+    <div class="modal-overlay" id="thankYouModal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+            <div class="modal-icon" aria-hidden="true">💜</div>
+            <h2 id="modal-title" class="modal-title">Thank You!</h2>
+            <p class="modal-message">
+                Your support means the world to us. You're helping shape the future of AI-powered website creation.
+            </p>
+            <p class="modal-submessage">
+                You'll be redirected to complete your contribution.
+            </p>
+            <button class="btn btn-primary modal-btn" id="modalContinue">Continue</button>
+        </div>
+    </div>
+
+    <!-- ============================================
+         MINIMAL VANILLA JS FOR MODAL
+         ============================================ -->
+    <script>
+        (function() {
+            'use strict';
+
+            // DOM Elements
+            const modal = document.getElementById('thankYouModal');
+            const modalClose = document.getElementById('modalClose');
+            const modalContinue = document.getElementById('modalContinue');
+            const stripeBtn = document.getElementById('stripe-btn');
+            const patreonBtn = document.getElementById('patreon-btn');
+
+            // Store the target URL for redirect
+            let targetUrl = '';
+
+            /**
+             * Show the thank-you modal
+             * @param {string} url - The URL to redirect to after modal
+             */
+            function showModal(url) {
+                targetUrl = url;
+                modal.hidden = false;
+                modal.classList.add('modal-visible');
+                document.body.style.overflow = 'hidden';
+                modalClose.focus();
+            }
+
+            /**
+             * Hide the thank-you modal
+             */
+            function hideModal() {
+                modal.classList.remove('modal-visible');
+                modal.hidden = true;
+                document.body.style.overflow = '';
+            }
+
+            /**
+             * Handle support button clicks
+             * @param {Event} e - Click event
+             */
+            function handleSupportClick(e) {
+                e.preventDefault();
+                const url = e.currentTarget.href;
+                showModal(url);
+            }
+
+            /**
+             * Continue to payment after modal
+             */
+            function continueToPayment() {
+                if (targetUrl) {
+                    window.open(targetUrl, '_blank', 'noopener,noreferrer');
+                }
+                hideModal();
+            }
+
+            /**
+             * Handle keyboard events for accessibility
+             * @param {KeyboardEvent} e - Keyboard event
+             */
+            function handleKeydown(e) {
+                if (e.key === 'Escape' && !modal.hidden) {
+                    hideModal();
+                }
+            }
+
+            /**
+             * Handle click outside modal to close
+             * @param {Event} e - Click event
+             */
+            function handleOverlayClick(e) {
+                if (e.target === modal) {
+                    hideModal();
+                }
+            }
+
+            // Event Listeners
+            stripeBtn.addEventListener('click', handleSupportClick);
+            patreonBtn.addEventListener('click', handleSupportClick);
+            modalClose.addEventListener('click', hideModal);
+            modalContinue.addEventListener('click', continueToPayment);
+            modal.addEventListener('click', handleOverlayClick);
+            document.addEventListener('keydown', handleKeydown);
+        })();
+    </script>
+</body>
+</html>
